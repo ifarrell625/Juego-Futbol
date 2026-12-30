@@ -10,6 +10,7 @@
 
 [node name="TournamentScreen" type="Node" unique_id=7013570]
 script = ExtResource("1_hvkgv")
+music = 3
 
 [node name="Background" type="TextureRect" parent="." unique_id=910031009]
 offset_right = 40.0

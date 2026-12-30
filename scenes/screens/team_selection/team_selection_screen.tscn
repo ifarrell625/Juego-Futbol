@@ -6,6 +6,7 @@
 
 [node name="TeamSelectionScreen" type="Node" unique_id=92778753]
 script = ExtResource("1_7ig0s")
+music = 3
 
 [node name="Background" type="TextureRect" parent="." unique_id=268142814]
 offset_right = 40.0
